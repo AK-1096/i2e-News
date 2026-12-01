@@ -1,5 +1,26 @@
 [
   {
+    "id": "techcrunch-anthropic-model-delay-amodei-law-2026-11-30",
+    "title": "Anthropic delays its next Claude model and backs laws to slow frontier AI — revise your client AI roadmaps now",
+    "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+    "source": "TechCrunch",
+    "summary": "Anthropic has announced a delay to its next AI model release while CEO Dario Amodei has publicly called for legislation to slow the pace of frontier AI development — a significant shift from the company's previous release cadence that directly affects how enterprises and consultancies should plan AI capability timelines with clients.",
+    "topic": "Latest",
+    "publishedDate": "2026-11-30",
+    "addedDate": "2026-12-01",
+    "audience": [
+      "ba-pc",
+      "pm",
+      "non-technical",
+      "developers"
+    ],
+    "relevance": {
+      "dailyImpact": "You can reference Anthropic's public statements in client status updates or steering-committee decks to shift AI roadmap conversations from fixed release-date assumptions to resilience-first planning — a more defensible posture for regulated pharma engagements where tool continuity is a GxP concern.",
+      "practicalBenefit": "Citing a CEO-level, vendor-sourced delay and a named legislative push in the AI vendor risk section of a GxP validation document turns a speculative timeline caveat into a documented, auditable risk factor that clients and regulators can verify independently.",
+      "whyRelevant": "When a pharma client asks you to build a 2027 AI strategy that assumes steady Claude capability upgrades, Anthropic's own model delay and Amodei's call for legislative slowdowns is a primary-source signal to revise those roadmap assumptions before budgets are locked."
+    }
+  },
+  {
     "id": "menlo-ventures-state-of-enterprise-ai-2026-11-03",
     "title": "Anchor every client AI conversation with the $177B enterprise spend data from Menlo's 2026 State of Enterprise AI report",
     "url": "https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/",
