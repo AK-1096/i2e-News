@@ -1,5 +1,34 @@
 [
   {
+    "id": "techcrunch-chatgpt-dots-background-agent-2026-12-02",
+    "title": "Queue background tasks in ChatGPT and pick up results when you're ready — no babysitting required",
+    "tools": [
+      "ChatGPT"
+    ],
+    "category": "workflow",
+    "whatItDoes": "OpenAI's Dots agent is a persistent background agent inside ChatGPT Plus that runs tasks while you work on something else. You describe a task with clear completion criteria, hand it off to Dots, and return to review the completed output at your own pace — no open browser tab required. Dots persists across sessions and can handle research, drafting, summarisation, and analysis tasks asynchronously without keeping a ChatGPT window open.",
+    "whatItImproves": "Before Dots, every ChatGPT task required an active, watched session — you stayed on the page while the model worked and lost context if you closed the tab, forcing sequential AI use that blocked other work. After handing a task to Dots, you can close ChatGPT entirely and return to a completed draft or analysis when you're ready, turning one-at-a-time synchronous prompting into an async queue that runs in parallel with the rest of your day.",
+    "howToTry": "1. Open ChatGPT Plus and locate the Dots agent via the agent picker in the sidebar or the new Agents panel — it is available to Plus subscribers from December 2, 2026 and rolling out progressively.\n2. Describe your task with an explicit, testable completion condition so Dots knows when to stop — for example: 'Research the five most common GxP deviation categories cited in FDA warning letters in 2025 and 2026, summarise each in two sentences with a named source, and return a numbered list when done.'\n3. Submit the task and close ChatGPT — Dots continues working in the background and does not require your session to remain open.\n4. Return to ChatGPT at your convenience, open the Dots thread, and review the completed output; use the conversation history to verify sources and check accuracy before using the content in a deliverable.\n5. Queue a follow-up task using the previous output as context — for example: 'Using the list above, draft a one-page briefing note for a pharma client QA lead explaining why each category matters in a CSV validation programme' — treating Dots as a persistent analyst you brief and check in on rather than supervise in real time.",
+    "sourceUrl": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+    "sourcePlatform": "blog",
+    "author": "Ivan Mehta",
+    "difficulty": "beginner",
+    "curatorVerified": false,
+    "publishedDate": "2026-12-02",
+    "addedDate": "2026-12-03",
+    "audience": [
+      "ba-pc",
+      "pm",
+      "qa",
+      "non-technical"
+    ],
+    "relevance": {
+      "dailyImpact": "You can assign a background research or drafting task to Dots before a client call and return to a completed first-pass output afterward, replacing the time you would have spent watching a ChatGPT session with async review that fits your schedule.",
+      "practicalBenefit": "Running multiple Dots tasks in parallel across a working day lets you produce several research or document prep outputs simultaneously without increasing active screen time, reducing the AI session overhead on every pharma client project where background research and structured summarisation are recurring tasks.",
+      "whyRelevant": "When you have a research or summarisation task on a pharma client engagement — such as gathering regulatory precedents, surveying recent FDA enforcement trends, or producing a first-pass literature summary — Dots lets you queue the work and pick up the result later without monitoring an open browser session."
+    }
+  },
+  {
     "id": "blog-mcp-server-claude-code-integration-2026-04-01",
     "title": "Connect Claude Code to any database or internal tool in minutes using an MCP server",
     "tools": [
