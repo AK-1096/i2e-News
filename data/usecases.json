@@ -1,5 +1,32 @@
 [
   {
+    "id": "youtube-aieng-claude-code-rethink-2026-11-19",
+    "title": "Audit your Claude Code setup for 5.5 — strip the scaffolding that's now holding it back",
+    "tools": [
+      "Claude Code"
+    ],
+    "category": "workflow",
+    "whatItDoes": "An Anthropic engineer's first-party walkthrough of which Claude Code harness patterns — elaborate CLAUDE.md instructions, prescriptive workflow scaffolding, and defensive prompting boilerplate — have become counterproductive with Claude 5.5 models. The talk identifies what is still worth keeping (hard constraints, naming rules, test commands) versus what the model now handles better without guidance, and is the most current Anthropic-sourced update to Claude Code setup practice available as of November 2026.",
+    "whatItImproves": "Before the review, teams accumulate Claude Code setups written for less capable models — over-specified CLAUDE.md files, procedural scaffolding, and defensive instructions that actively suppress the judgment improvements in Claude 5.5. After auditing and removing those layers, the same tasks produce better outputs because the model is no longer constrained by an outdated procedure it is now more capable than.",
+    "howToTry": "1. Watch the talk (approximately 17 minutes) and note which categories Lydia Hallie marks as no longer needed — specifically prescriptive how-to steps, model guidance for tasks the model now handles by default, and boilerplate defensive instructions.\n2. Open your project CLAUDE.md and tag each line as: hard constraint (keep), style or naming rule (keep if critical), or procedural instruction (candidate for removal).\n3. Remove all procedural instructions and replace them with outcome requirements — write 'all tests must pass before committing' instead of a numbered testing procedure the agent should follow.\n4. Run your three most common Claude Code tasks on the slimmed-down setup and compare output quality, autonomy, and accuracy against your previous baseline.\n5. Add back only constraints for failures that emerge from the leaner file — keep it outcome-focused rather than instructional, and re-test after each addition.",
+    "sourceUrl": "https://www.youtube.com/watch?v=vlfCjWuv4es",
+    "sourcePlatform": "youtube",
+    "author": "Lydia Hallie",
+    "difficulty": "intermediate",
+    "curatorVerified": false,
+    "publishedDate": "2026-11-19",
+    "addedDate": "2026-12-10",
+    "audience": [
+      "developers",
+      "qa"
+    ],
+    "relevance": {
+      "dailyImpact": "You can audit and trim your project CLAUDE.md today using Lydia Hallie's framework and immediately receive higher-quality, more autonomous outputs on the same coding and refactoring tasks your team already runs on client repositories.",
+      "practicalBenefit": "A leaner, outcome-focused CLAUDE.md gives every developer on a pharma client engagement the same quality floor from Claude 5.5 without artificially constraining the model's improved judgment, reducing the rework rounds that follow a procedure-constrained first draft.",
+      "whyRelevant": "When your team uses Claude Code on pharma client software, a setup written for earlier models is now restricting the stronger judgment in Claude 5.5, producing outputs that follow your old procedure rather than finding the safest, most correct approach for the codebase under review."
+    }
+  },
+  {
     "id": "techcrunch-chatgpt-dots-background-agent-2026-12-02",
     "title": "Queue background tasks in ChatGPT and pick up results when you're ready — no babysitting required",
     "tools": [
