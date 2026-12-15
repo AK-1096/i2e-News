@@ -1,5 +1,27 @@
 [
   {
+    "id": "openai-gpt-6-3-astra-2026-12-11",
+    "title": "GPT-6.3 Astra is out: re-benchmark your daily ChatGPT and Copilot tasks on the new frontier model",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "source": "OpenAI",
+    "summary": "OpenAI released GPT-6.3 Astra on December 11, 2026, its latest frontier model succeeding GPT-5.6, with a published system card covering safety and capability benchmarks across coding, reasoning, and professional knowledge tasks. The release directly upgrades the capabilities available in ChatGPT and Microsoft 365 Copilot — the tools i2e employees use daily for drafting deliverables, reviewing validation documents, and producing client outputs.",
+    "topic": "Latest",
+    "publishedDate": "2026-12-11",
+    "addedDate": "2026-12-15",
+    "audience": [
+      "developers",
+      "qa",
+      "ba-pc",
+      "pm",
+      "non-technical"
+    ],
+    "relevance": {
+      "dailyImpact": "You can open ChatGPT or M365 Copilot today and run a standard protocol review or gap-analysis prompt to benchmark whether output quality has visibly improved on the technical pharma content your tasks involve — no workflow change required.",
+      "practicalBenefit": "GPT-6.3 Astra's vendor-published system card gives you a concrete, dateable capability reference to include in client AI roadmap discussions and tool assessments, supporting recommendations on whether OpenAI's latest model offers a measurable improvement for GxP-adjacent work where reasoning quality directly affects deliverable accuracy.",
+      "whyRelevant": "GPT-6.3 Astra is the new model behind ChatGPT and M365 Copilot — the same tools you use daily to draft validation documents, produce client status updates, and review pharma deliverables — so the quality ceiling on those tasks has just moved."
+    }
+  },
+  {
     "id": "techcrunch-aws-claude-on-premises-2026-12-02",
     "title": "Run Claude inside your own infrastructure: AWS now offers on-premises Claude deployment for pharma-grade data control",
     "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
