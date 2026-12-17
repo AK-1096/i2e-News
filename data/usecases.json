@@ -1,5 +1,33 @@
 [
   {
+    "id": "blog-claude-haiku-5-5-browser-use-2026-10-07",
+    "title": "Automate repetitive web tasks with Claude Haiku 5.5 browser use — no scraping code required",
+    "tools": [
+      "Claude"
+    ],
+    "category": "automation",
+    "whatItDoes": "Claude Haiku 5.5 includes a browser use capability that lets it interact with web pages — clicking buttons, filling forms, navigating menus, and extracting structured data — by receiving screenshots and issuing typed or click actions. You describe the task in natural language, provide the starting URL, and the model handles navigation autonomously. Because Haiku 5.5 is specifically designed for high-volume, repetitive, speed-sensitive tasks like browser use and subagents, it is substantially cheaper and faster per action than using a Fable-class model for the same work.",
+    "whatItImproves": "Before browser use, pulling data from regulatory portals, checking submission status pages, or gathering information across multiple web sources required either manual copy-paste work or custom scraping code that breaks every time the page layout changes. After setting up Haiku 5.5 for browser use via the API, the same tasks run on-demand in plain language without any maintenance overhead — a one-time setup replaces recurring manual effort on every project that touches a web-based data source.",
+    "howToTry": "1. Add the computer_use_20250124 tool to your Anthropic API tools list and set the model to claude-haiku-5-5 — the full setup is documented in Anthropic's computer use quickstart at docs.anthropic.com/en/docs/agents-and-tools/computer-use.\n2. Send a messages request with a plain-language task describing the starting URL and goal — for example: 'Go to clinicaltrials.gov, search for trials matching NCT04512345, and return the current recruitment status and primary completion date.'\n3. Inspect the screenshot and action trace the model returns after each step to confirm it is navigating correctly before you automate fully.\n4. For recurring data-collection tasks, wrap the API call in a Python script with a scheduled trigger and write the structured output directly to a spreadsheet, JSON file, or database row.\n5. Set a maximum-steps limit in your loop to cap run length and cost on any task where the page may load unexpectedly; Haiku 5.5's per-token price means even a 50-step browser session costs a fraction of a Fable-class equivalent.",
+    "sourceUrl": "https://www.anthropic.com/news/claude-haiku-5-5",
+    "sourcePlatform": "blog",
+    "author": "Anthropic",
+    "difficulty": "intermediate",
+    "curatorVerified": false,
+    "publishedDate": "2026-10-07",
+    "addedDate": "2026-12-17",
+    "audience": [
+      "developers",
+      "qa",
+      "ba-pc"
+    ],
+    "relevance": {
+      "dailyImpact": "You can assign a browser-based data-collection task to Haiku 5.5 before a client call and return to a structured, ready-to-use extract without manually navigating multiple web portals yourself, cutting the research overhead on any recurring information-gathering step in a pharma engagement.",
+      "practicalBenefit": "Running web extraction through Haiku 5.5 rather than a Fable-class model cuts per-task AI cost significantly while keeping the plain-language interface — making it practical to automate recurring portal lookups and status checks on every GxP project without inflating the AI tooling budget.",
+      "whyRelevant": "When you need to pull information from a pharma regulatory portal, check submission statuses across multiple agency websites, or gather structured reference data from public databases for a client deliverable, Claude Haiku 5.5 browser use completes those tasks on demand without bespoke scraping code that breaks on every page update."
+    }
+  },
+  {
     "id": "youtube-aieng-claude-code-rethink-2026-11-19",
     "title": "Audit your Claude Code setup for 5.5 — strip the scaffolding that's now holding it back",
     "tools": [
