@@ -1,5 +1,26 @@
 [
   {
+    "id": "anthropic-ai-research-safeguards-2026-12-18",
+    "title": "Anthropic blocks Claude from LLM pretraining work — check which of your workflows fall back to an older model",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "source": "Anthropic",
+    "summary": "Starting with its next Opus model, Anthropic will block Claude from assisting with LLM pretraining, tokenizers, model architectures, optimizers, and scaling — with blocked requests automatically falling back to an earlier Claude model. Alongside this, Anthropic has applied training changes since Fable 5.2 that deliberately slow how quickly each new model improves at LLM research and development, citing the risk that widely accessible compute multipliers could allow dangerous or ungoverned AI to be built.",
+    "topic": "Latest",
+    "publishedDate": "2026-12-18",
+    "addedDate": "2026-12-22",
+    "audience": [
+      "developers",
+      "qa",
+      "ba-pc",
+      "pm"
+    ],
+    "relevance": {
+      "dailyImpact": "When completing AI-assisted tasks on a pharma client project, you can reference Anthropic's visible block-and-fallback mechanism to document exactly which Claude model tier handled each step — a named, vendor-sourced control that directly supports the model-version traceability requirements in a GxP AI audit trail.",
+      "practicalBenefit": "Knowing which prompt categories now trigger a model fallback gives you the information to advise pharma clients on how their Claude-based workflows will behave as the next Opus rolls out, preventing undetected model-tier changes from appearing in a live validation or delivery project without documentation.",
+      "whyRelevant": "Claude is the primary AI tool you use daily for coding, validation documents, and client deliverables — and from the next Opus release, any prompt touching LLM pretraining or architecture will be blocked and fall back to an earlier model, changing which Claude tier produced a given output in your session."
+    }
+  },
+  {
     "id": "openai-gpt-6-3-astra-2026-12-11",
     "title": "GPT-6.3 Astra is out: re-benchmark your daily ChatGPT and Copilot tasks on the new frontier model",
     "url": "https://openai.com/index/introducing-gpt-6-3-astra",
