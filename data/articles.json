@@ -1,5 +1,27 @@
 [
   {
+    "id": "mit-technology-review-ai-2026-charts-2026-12-17",
+    "title": "Use MIT's 10-chart AI briefing to anchor every 2027 client conversation on what actually shifted in 2026",
+    "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+    "source": "MIT Technology Review",
+    "summary": "MIT Technology Review's independently sourced 10-chart analysis of 2026 AI developments documents AI-enabled cyberattacks now breaching CIA, FBI, and federal agency systems, Anthropic's disclosure that Claude wrote more than 80% of its code and that recursive self-improvement may be approaching, China's open-weight models within three to six months of US frontier capability, and AI propping up US GDP while delivering no measurable enterprise profit outside tech. Together the charts give i2e consultants dateable, verifiable benchmarks across every AI theme pharma clients are tracking as they build 2027 roadmaps.",
+    "topic": "Latest",
+    "publishedDate": "2026-12-17",
+    "addedDate": "2026-12-29",
+    "audience": [
+      "ba-pc",
+      "pm",
+      "non-technical",
+      "developers",
+      "qa"
+    ],
+    "relevance": {
+      "dailyImpact": "You can pull specific charts from this article into a client status update or steering-committee deck to make your 2027 risk and roadmap conversations concrete, citing dateable findings on cyberattack escalation, recursive self-improvement disclosures, and China's capability convergence rather than relying on speculative framing.",
+      "practicalBenefit": "The article's structured breakdown of where AI ROI is and is not showing up in macroeconomic data gives you a named, authoritative source to include in client AI governance documentation and procurement assessments, directly supporting the evidence-backed recommendations pharma clients require before committing 2027 AI investment budgets.",
+      "whyRelevant": "When a pharma client asks you to anchor a 2027 AI strategy in something more concrete than vendor marketing, this MIT Technology Review retrospective gives you independently sourced figures — METR's finding that AI tools account for 80% of Anthropic's speedup, confirmed federal agency breaches, and ROI still flat outside tech — across the exact vendor names and risk themes your clients are already tracking."
+    }
+  },
+  {
     "id": "anthropic-ai-research-safeguards-2026-12-18",
     "title": "Anthropic blocks Claude from LLM pretraining work — check which of your workflows fall back to an older model",
     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
