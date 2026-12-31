@@ -1,5 +1,36 @@
 [
   {
+    "id": "blog-claude-prefill-response-technique-2025-11-10",
+    "title": "Prefill Claude's response to skip preambles and lock in your output format instantly",
+    "tools": [
+      "Claude",
+      "ChatGPT"
+    ],
+    "category": "prompting-technique",
+    "whatItDoes": "Prefilling means placing the opening character or phrase of your expected output at the start of Claude's reply, forcing the model to continue from that exact point with no conversational wrapper. For JSON output, prefilling with an opening brace makes Claude return only valid JSON with no 'Here's the JSON you requested:' sentence before it. For structured reports, prefilling with the first section heading opens the response directly at that heading. The technique works via the API by adding an assistant-role message, and can be approximated in chat interfaces through an explicit 'begin your response with…' instruction.",
+    "whatItImproves": "Without prefilling, Claude routinely opens with an acknowledgement sentence that must be manually stripped before the output can be used in a downstream system, copied into a document, or parsed by code. After adding a prefill, the first token of the response is always the first token of content — removing the cleanup step on every repeated use and making AI output slot directly into templates, parsers, and review workflows without post-processing.",
+    "howToTry": "1. In the Anthropic API, add a second entry to your messages array with role set to 'assistant' and content set to the opening of your expected output — for example '{' to force JSON, or '## Findings\\n' to open directly at a section heading — then send the request; Claude continues from your prefill with no preamble.\n2. In Claude.ai chat, approximate the same effect by adding this instruction at the end of your prompt: 'Output only valid JSON with no preamble. Begin your response with an opening brace.' — the model treats this as a strong format constraint.\n3. For non-JSON structured output such as a two-section Findings/Recommendations report, prefill or instruct with the exact heading and format you want as the very first line, so the model starts writing content rather than reintroducing the task.\n4. Compare a response with and without the prefill on the same structured task; confirm that the preamble is gone and the first word of content is the first word of the response before saving it to a prompt template.\n5. Add the prefill or its chat-interface equivalent to every shared prompt template for recurring deliverables — gap-analysis rows, validation finding summaries, status report sections — so preamble-free output is the default across the team on every session.",
+    "sourceUrl": "https://claude.com/resources/articles/best-practices-for-prompt-engineering",
+    "sourcePlatform": "blog",
+    "author": "Anthropic",
+    "difficulty": "beginner",
+    "curatorVerified": false,
+    "publishedDate": "2025-11-10",
+    "addedDate": "2026-12-31",
+    "audience": [
+      "developers",
+      "qa",
+      "ba-pc",
+      "pm",
+      "non-technical"
+    ],
+    "relevance": {
+      "dailyImpact": "Prefilling the first word of your expected format on any recurring structured-output task removes the cleanup step from every session, so gap-analysis rows, JSON extracts, and validation finding summaries arrive ready to paste rather than requiring manual trimming each time.",
+      "practicalBenefit": "Adding a prefill instruction to shared prompt templates for GxP document reviews and client deliverables gives every team member consistently clean, preamble-free output that slots directly into Word templates, review checklists, or downstream code parsers without individual post-processing.",
+      "whyRelevant": "When you use Claude to extract structured data, produce JSON outputs, or draft a standard-format section of a validation document, the model's default preamble adds noise you must manually strip before the output can be used in a template, parser, or client deliverable."
+    }
+  },
+  {
     "id": "blog-claude-haiku-5-5-browser-use-2026-10-07",
     "title": "Automate repetitive web tasks with Claude Haiku 5.5 browser use — no scraping code required",
     "tools": [
